@@ -39,7 +39,7 @@ local entity = spawner.Create({
 		Values = {3, 3, 2, 2}
 	},
 	Movement = {
-		Speed = 40,
+		Speed = 240,
 		Delay = 0,
 		Reversed = false
 	},
