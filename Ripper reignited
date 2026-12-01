@@ -32,7 +32,7 @@ local entity = Spawner:Create({
 	Movement = {
 		Speed = 215,
 		Delay = 6.771,
-		Reversed = false
+		Reversed = true
 	},
 	Rebounding = {
 		Enabled = false,
